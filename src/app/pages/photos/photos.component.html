@@ -1,0 +1,20 @@
+<main class="photos-container">
+  <div class="photos-grid" role="list" aria-label="Photo stream">
+    @for (photo of photos(); track photo.id) {
+      <div role="listitem">
+        <app-photo-card
+          class="photo-card"
+          actionLabel="add to favorites"
+          overlayIcon="favorite"
+          [photo]="photo"
+          (cardClick)="onPhotoClick($event)"
+        />
+      </div>
+    }
+  </div>
+
+  <!-- Sentinel element triggers infinite scroll -->
+  <div appInfiniteScroll aria-hidden="true" class="sentinel" (scrolledToEnd)="loadMore()"></div>
+
+  <app-loader [loading]="loading()" />
+</main>

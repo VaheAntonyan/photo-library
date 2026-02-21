@@ -1,0 +1,33 @@
+@if (photo(); as photo) {
+  <main class="detail-container" aria-label="Photo detail">
+    <div class="photo-viewer">
+      <img
+        class="main-img"
+        width="200"
+        height="300"
+        priority="high"
+        [ngSrc]="photo.url"
+        [alt]="'Full size photo ' + photo.id"
+      />
+    </div>
+
+    <div class="actions">
+      <button
+        class="remove-button"
+        mat-flat-button
+        color="warn"
+        aria-label="Remove this photo from favorites"
+        (click)="removeFromFavorites()"
+      >
+        <mat-icon>heart_broken</mat-icon>
+        Remove from favorites
+      </button>
+    </div>
+  </main>
+} @else {
+  <main class="error-container">
+    <span class="material-icons error-icon" aria-hidden="true">image_not_supported</span>
+    <p class="error-text">Photo not found in your favorites.</p>
+    <button mat-stroked-button class="back-button" (click)="goBack()">← Go back</button>
+  </main>
+}

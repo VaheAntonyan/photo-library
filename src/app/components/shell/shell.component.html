@@ -1,0 +1,19 @@
+<nav mat-tab-nav-bar role="navigation" aria-label="Main navigation" [tabPanel]="tabPanel">
+  @for (item of navItems; track item.path) {
+    <a
+      #rla="routerLinkActive"
+      mat-tab-link
+      routerLinkActive
+      [routerLink]="item.path"
+      [attr.aria-label]="item.ariaLabel"
+      [active]="rla.isActive"
+      [routerLinkActiveOptions]="item.routerLinkActiveOptions"
+    >
+      {{ item.label }}
+    </a>
+  }
+</nav>
+
+<mat-tab-nav-panel #tabPanel>
+  <router-outlet />
+</mat-tab-nav-panel>

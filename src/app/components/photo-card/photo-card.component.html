@@ -1,0 +1,22 @@
+<div
+  class="photo-card"
+  matRipple
+  role="button"
+  tabindex="0"
+  [attr.aria-label]="'Photo ' + photo().id + ', click to ' + actionLabel()"
+  (click)="cardClick.emit(photo())"
+  (keydown.enter)="cardClick.emit(photo())"
+  (keydown.space)="cardClick.emit(photo())"
+>
+  <img
+    class="photo-img"
+    width="200"
+    height="300"
+    priority="high"
+    [ngSrc]="photo().thumbnailUrl"
+    [alt]="'Photo ' + photo().id"
+  />
+  <div class="photo-overlay" aria-hidden="true">
+    <mat-icon class="overlay-icon" [class.favorite]="isFavorite()">{{ overlayIcon() }}</mat-icon>
+  </div>
+</div>

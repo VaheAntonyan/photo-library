@@ -1,0 +1,23 @@
+<main class="favorites-container">
+  @if (hasFavorites()) {
+    <div class="favorites-grid" role="list" aria-label="Favorite photos">
+      @for (photo of favorites(); track photo.id) {
+        <div role="listitem">
+          <app-photo-card
+            class="photo-card"
+            actionLabel="view full photo"
+            overlayIcon="open_in_full"
+            [photo]="photo"
+            (cardClick)="onPhotoClick($event)"
+          />
+        </div>
+      }
+    </div>
+  } @else {
+    <div class="empty-favorites" role="status">
+      <span class="material-icons empty-icon" aria-hidden="true">favorite_border</span>
+      <p class="empty-title">No favorites yet</p>
+      <p class="empty-subtitle">Click on a photo in the stream to add it here.</p>
+    </div>
+  }
+</main>

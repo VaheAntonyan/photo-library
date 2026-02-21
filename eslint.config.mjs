@@ -32,6 +32,7 @@ export default tseslint.config([
           allowStaticOnly: true,
         },
       ],
+      '@typescript-eslint/no-invalid-void-type': 'off',
     },
   },
   {

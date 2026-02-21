@@ -1,0 +1,39 @@
+.favorites-container {
+  padding: 1.5rem 1rem;
+
+  .favorites-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+
+    .photo-card {
+      display: block;
+      height: 300px;
+      width: 200px;
+    }
+  }
+
+  .empty-favorites {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+    color: var(--mat-sys-on-surface-variant, #9ca3af);
+
+    .empty-icon {
+      font-size: 3.75rem;
+    }
+
+    .empty-title {
+      font-size: 1.125rem;
+      font-weight: 500;
+    }
+
+    .empty-subtitle {
+      font-size: 0.875rem;
+    }
+  }
+}

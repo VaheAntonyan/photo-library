@@ -1,0 +1,25 @@
+:host {
+  width: 100%;
+
+  .photos-container {
+    width: 100%;
+    padding: 1.5rem 1rem;
+
+    .photos-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      justify-content: center;
+
+      .photo-card {
+        display: block;
+        height: 300px;
+        width: 200px;
+      }
+    }
+
+    .sentinel {
+      height: 1px;
+    }
+  }
+}
