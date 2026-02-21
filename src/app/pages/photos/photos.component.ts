@@ -47,10 +47,16 @@ export class PhotosComponent implements OnInit {
 
   onPhotoClick(photo: Photo): void {
     if (this.favoritesService.isFavorite(photo.id)) {
-      this.snackBar.open('Already in Favorites', '', { duration: 2000 });
+      this.snackBar.open('Already in Favorites', 'OK', {
+        duration: 2000,
+        panelClass: ['snackbar-info'],
+      });
     } else {
       this.favoritesService.addFavorite(photo);
-      this.snackBar.open('Added to Favorites ❤️', '', { duration: 2000 });
+      this.snackBar.open('Added to Favorites ❤️', 'DONE', {
+        duration: 2000,
+        panelClass: ['snackbar-success'],
+      });
     }
   }
 }

@@ -1,1 +1,13 @@
 /* You can add global styles to this file, and also import other style files */
+
+.snackbar-success {
+  --mat-snack-bar-container-color: rgba(20, 100, 60, 0.95);
+  --mat-snack-bar-label-text-color: #e8f5e9;
+  --mat-snack-bar-button-color: #ffffff;
+}
+
+.snackbar-info {
+  --mat-snack-bar-container-color: rgba(30, 30, 35, 0.9);
+  --mat-snack-bar-label-text-color: #d1d1d1;
+  --mat-snack-bar-button-color: #90caf9;
+}
