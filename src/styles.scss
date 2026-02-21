@@ -1,5 +1,11 @@
 /* You can add global styles to this file, and also import other style files */
 
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
 .snackbar-success {
   --mat-snack-bar-container-color: rgba(20, 100, 60, 0.95);
   --mat-snack-bar-label-text-color: #e8f5e9;
